@@ -2,7 +2,7 @@
 Item requirements and bonus attributes are disabled by default. To enable them, open the config.yml and enable the ones you want under "Items". "lore-requirements" is needed for the others to work, even when they are enabled.
 
 == Requirements ==
-Items can be given requirements to be used when enabled in the config. Available requirements are:
+Items can be given requirements to be used when enabled in the config. To do so, add one of the requirements to the item's lore. Available requirements are:
 | Class Req: {class} | Requires the specified class to use the item |
 | Class Req: {class1}, {class2} | Requires any of the specified classes to use the item |
 | Excluded Class: {class} | Requires the player to not be the specified class to use the item |
