@@ -9,6 +9,7 @@ Items can be given requirements to be used when enabled in the config. To do so,
 | Level Req: {level} | Requires the player to be at least the given level to use the item |
 | Requires {skill}: {level} | Requires a skill to have a certain rank before using the item |
 | {attr} Req: {amount} | Requires a player to have enough attribute points to use the item |
+|____________________________|
 
 == Attribute Bonuses ==
 Items can provide bonus stats to players when enabled through the attributes system. The format looks like this by default:
