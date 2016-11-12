@@ -5,7 +5,7 @@ You can find the editor here:
 
 == Things to Know ==
 | {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/tooltip.png}} | Hovering over any option's label provides you with an explanatory bit of text. |
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/scalingNumbers.png}} | Options that look like this are a base number followed by the additional amount per level. Negatives and decimals work for both boxes. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/scalingNumbers.png}} | Options that look like this are a base number followed by the additional amount per level (skill level when working with skills, class level when working with classes). Negatives and decimals work for both boxes. |
 | {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/loadingFiles.png}} | You can drop .yml files you've made before (or examples you've found) anywhere in the tool and it will let you edit them. |
 | {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/dragAndDrop.png}} | Skill effects and be dragged and dropped onto others to change how things are structured. |
 | _______________________________ 
