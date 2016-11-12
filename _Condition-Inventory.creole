@@ -1,5 +1,5 @@
 === Condition ===
-Child components are applied to each target with health matching the specified settings.
+Child components are applied to each player target who has items meeting the defined requirements within their inventory.
 
 === Options ===
 |= Name |= YAML Key |= Type |= Description |
