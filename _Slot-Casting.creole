@@ -1,6 +1,6 @@
 == Description ==
 |{{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/castItem.png}}|Slot Casting allows you to set up one slot in players' hot bars that will be a designated skill slot. This slot can cycle through all available skills by left/right clicking and then cast the currently selected skill by dropping it (Q). Before casting, it will display particles where the skill will affect. See [[Particle Previews | Particle Previews]] for more details.|
-|____________________________|
+|_________________________________________|
 
 == What can be Customized ==
 Skill icons are directly used in the slot to show what one you are using. Also, any of the following details can be changed in config.yml under "Casting":
