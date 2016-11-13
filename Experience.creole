@@ -8,7 +8,7 @@ The default formula set up is the following:
 
 Where x, y, and z are values from the config. To view how turns into numbers each level, visit the tool here:
 
-[[Exp Formula Tool|https://people.rit.edu/sms6462/mc/exp]]
+[[Exp Formula Tool|http://eniripsa96.github.io/SkillAPI/exp]]
 
 == Custom Formulas ==
 You can enable and make up your own formula as well. To do so, enable the "use-custom" under "Experience" in the config.yml file and then change "custom-formula" to whatever you want it to be.
