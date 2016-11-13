@@ -1,7 +1,6 @@
 ==Current Extras==
 These are the currently available features. This list will continue to grow over time.
 |= Category |= Features
-| Plugin Support | [[RPGInventory | https://www.spigotmc.org/resources/rpg-inventory-premium-now-without-breaking-chests-1-7-10-1-10-x.12498/]]
 | Casting | [[Slot Casting | _Slot Casting]] \\ [[Custom Casting | _Custom Casting]]
 | Conditions | [[Else | _Condition Else]] \\ [[Permission | _Condition Permission]] \\ [[Slot | _Condition Slot]]
 | Mechanics | [[Held Item | _Mechanic Held Item]] \\ [[Particle Effect | _Mechanic Particle Effect]] \\ [[Value Health | _Mechanic Value Health]] \\ [[Value Lore Slot | _Mechanic Value Lore Slot]] \\ [[Value Mana | _Mechanic Value Mana]] 
