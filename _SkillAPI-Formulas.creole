@@ -18,7 +18,7 @@ Formulas can also use functions in the premium version. Available functions are:
 | sign(x) | 1 if positive, -1 if negative, 0 if 0 | sign(cos(lvl * 20)) |
 | sin(x) | Sine using degrees | sin(lvl ^ 2) |
 | sq(x) | Square (x * x) | sq(lvl) * 2 |
-| tan(x) | Tangent using degrees | 
+| tan(x) | Tangent using degrees | tan(lvl ^ 0.1) |
 
 
 == Order of Operations ==
