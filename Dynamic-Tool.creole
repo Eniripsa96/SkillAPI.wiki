@@ -47,11 +47,11 @@ You can find the editor here:
 | [[Flag Clear|_Mechanic Flag Clear]] | [[Flag Toggle|_Mechanic Flag Toggle]] | [[Heal|_Mechanic Heal]] | [[Immunity|_Mechanic Immunity]] | 
 | [[Interrupt|_Mechanic Interrupt]] | [[Item|_Mechanic Item]] | [[Item Projectile|_Mechanic Item Projectile]] | [[Item Remove|_Mechanic Item Remove]] | 
 | [[Launch|_Mechanic Launch]] | [[Lightning|_Mechanic Lightning]] | [[Mana|_Mechanic Mana]] | [[Message|_Mechanic Message]] | 
-| [[Particle|_Mechanic Particle]] | [[Particle Animation|_Mechanic Particle Animation]] | [[Particle Projectile|_Mechanic Particle Projectile]] | [[Passive|_Mechanic Passive]] | 
-| [[Permission|_Mechanic Permission]] | [[Potion|_Mechanic Potion]] | [[Potion Projectile|_Mechanic Potion Projectile]] | [[Projectile|_Mechanic Projectile]] | 
-| [[Purge|_Mechanic Purge]] | [[Push|_Mechanic Push]] | [[Remember Targets|_Mechanic Remember Targets]] | [[Repeat|_Mechanic Repeat]] | 
-| [[Sound|_Mechanic Sound]] | [[Speed|_Mechanic Speed]] | [[Status|_Mechanic Status]] | [[Taunt|_Mechanic Taunt]] | 
-| [[Value Add|_Mechanic Value Add]] | [[Value Attribute|_Mechanic Value Attribute]] | [[Value Location|_Mechanic Value Location]] | [[Value Lore|_Mechanic Value Lore]] | 
-| [[Value Multiply|_Mechanic Value Multiply]] | [[Value Random|_Mechanic Value Random]] | [[Value Set|_Mechanic Value Set]] | [[Warp|_Mechanic Warp]] | 
-| [[Warp Location|_Mechanic Warp Location]] | [[Warp Random|_Mechanic Warp Random]] | [[Warp Swap|_Mechanic Warp Swap]] | [[Warp Target|_Mechanic Warp Target]] | 
-| [[Warp Value|_Mechanic Warp Value]] | [[Wolf|_Mechanic Wolf]] | 
+| [[Particle|_Mechanic Particle]] | [[Particle Animation|_Mechanic Particle Animation]] | [[Particle Effect|_Mechanic Particle Effect]] | [[Particle Projectile|_Mechanic Particle Projectile]] | 
+| [[Passive|_Mechanic Passive]] | [[Permission|_Mechanic Permission]] | [[Potion|_Mechanic Potion]] | [[Potion Projectile|_Mechanic Potion Projectile]] | 
+| [[Projectile|_Mechanic Projectile]] | [[Purge|_Mechanic Purge]] | [[Push|_Mechanic Push]] | [[Remember Targets|_Mechanic Remember Targets]] | 
+| [[Repeat|_Mechanic Repeat]] | [[Sound|_Mechanic Sound]] | [[Speed|_Mechanic Speed]] | [[Status|_Mechanic Status]] 
+| [[Taunt|_Mechanic Taunt]] | [[Value Add|_Mechanic Value Add]] | [[Value Attribute|_Mechanic Value Attribute]] | [[Value Location|_Mechanic Value Location]] 
+| [[Value Lore|_Mechanic Value Lore]] | [[Value Multiply|_Mechanic Value Multiply]] | [[Value Random|_Mechanic Value Random]] | [[Value Set|_Mechanic Value Set]] 
+| [[Warp|_Mechanic Warp]] | [[Warp Location|_Mechanic Warp Location]] | [[Warp Random|_Mechanic Warp Random]] | [[Warp Swap|_Mechanic Warp Swap]] 
+| [[Warp Target|_Mechanic Warp Target]] | [[Warp Value|_Mechanic Warp Value]] | [[Wolf|_Mechanic Wolf]] | 
