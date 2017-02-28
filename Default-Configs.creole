@@ -168,10 +168,22 @@ Items:
   # The text used for providing attributes
   attribute-text: '{attr}: '
   #
-  # How many players to check for the requirements each tick
-  # This should be increased on larger servers to prevent
-  # large delays before the same player is checked again
-  players-per-check: 1
+  # The slots to check for items in and apply requirements to.
+  # This does not include held item, as that fluctuates and is assumed
+  # Slots are based on the following:
+  # 0-8 = hot bar
+  # 9-35 = main inventory
+  # 36 = boots
+  # 37 = leggings
+  # 38 = chestplate
+  # 39 = helmet
+  # 40 = off hand
+  slots:
+  - 36
+  - 37
+  - 38
+  - 39
+  - 40
 #
 GUI:
   #
@@ -244,12 +256,115 @@ GUI:
   # Whether or not to display a player's level below their name
   show-class-level: true
   #
-  # Whether or not to use map trees instead of the regular ones
-  # View map.yml for further customization for this option
-  # Also add more schemes by adding folders in the "img" folder
-  # Allow for both map skill trees and regular ones by setting
-  # this to "partial"
-  map-tree-enabled: false
+  # The text to show with the player's level when enabled.
+  # This always appears as {level} {text}
+  class-level-text: 'Level'
+#
+Casting:
+  #
+  # Whether or not the main casting option is enabled
+  enabled: true
+  #
+  # Whether or not to use the mult-bar implementation.
+  # When enabled:
+  # - Left/Right clicking on item opens skill bars
+  # - Skills assigned through tree
+  # - Preview when hovering in the skill bar
+  # - Limited number of skills can be put on skill bars
+  # When disabled:
+  # - Left/Right clicking on item cycles through skills
+  # - Preview when hovering the item
+  # - No limit on skills (though makes cycling hard to find skills)
+  bars: true
+  #
+  # Whether or not to use the combat bar implementation. Details:
+  # - Specified slot becomes a toggle item
+  # - Can optionally move over or require interacting (left, right, or drop) to swap modes
+  # - Swaps between combat mode and passive mode
+  # - In combat mode, works like the classic skill bar
+  # - In passive mode, no skills are shown
+  # - Passive and combat modes each have their own stored contents
+  # - combat mode uses the skill bar settings
+  combat: false
+  #
+  # Global cooldown between skill casts in seconds
+  cooldown: 0
+  #
+  # Settings for skill target indicators that play effects
+  # to show where a skill will hit
+  cast-indicator:
+    #
+    # Whether or not the feature is enabled
+    enabled: true
+    #
+    # How tightly to pack particles in the effect. A higher
+    # density will play more particles. It represents the
+    # amount of particles played per block units
+    density: 1
+    #
+    # How often the particles are played for the effect
+    # in plays per second
+    frequency: 10
+    #
+    # How fast position animations happen in blocks per second
+    animation: 1
+    #
+    # Particle to use when it has a target
+    particle:
+      particle: 'crit'
+      dx: 0
+      dy: 0
+      dz: 0
+      speed: 0
+      amount: 1
+  #
+  # The slot the item is kept in, must be in the range 1-9
+  slot: 9
+  #
+  # The item to use in the cast slot.
+  # When not using bars, this only shows up when no skills
+  # are available for use.
+  item:
+    type: BOOK
+    data: 0
+    durability: 0
+    name: '&dSkills'
+    lore:
+    - ''
+    - '&6Left Click&2 - First skill set'
+    - '&6Right Click&2 - Second skill set'
+    - '&6Q&2 - Organize skills'
+  #
+  # The item used in the bar GUI to describe the hover bar
+  hover-item:
+    type: BOOKSHELF
+    data: 0
+    durability: 0
+    name: '&6Hover Bar'
+    lore:
+    - ''
+    - 'Skills in this row will'
+    - 'be usable via left clicking'
+    - 'the cast item and will let'
+    - 'you see where they will hit'
+    - 'before casting them.'
+  #
+  # The item used in the bar GUI to describe the instant bar
+  instant-item:
+    type: BOOKSHELF
+    data: 0
+    durability: 0
+    name: '&6Instant Bar'
+    data: 0
+    durability: 0
+    name: '&6Instant Bar'
+    lore:
+    - ''
+    - 'Skills in this row will'
+    - 'be usable via right clicking'
+    - 'the cast item and will be'
+    - 'cast immediately when switching'
+    - 'to their slot.'
 #
 Click Combos:
   #
@@ -899,4 +1014,149 @@ customize:
   sender: 'PLAYER_ONLY'
   enabled: 'true'
   cooldown: 0
+}}}
+== effects.yml ==
+{{{
+# These keys are used in the "Shape" and "Animation" options for the Particle Effect mechanic
+# When used for the "Shape" option, these will be how the particles are arranged
+# When used for the "Animation" option, the formula will make up the path the particles follow
+single:
+  # The formula determining position, which has access to these values:
+  #   t = domain * currentStep / steps
+  #   p = currentStep / steps
+  #   c = cos(Math.PI * 2 * currentStep * domain / steps)
+  #   s = sin(Math.PI * 2 * currentStep * domain / steps)
+  formula: 0
+  # How many particles compose the shape/path
+  steps: 1
+  # How many copies to show (3 copies would have one copy every 120 degrees so it is symmetric)
+  copies: 1
+  # How far the direction should change (1 is a full circle, 0.5 would be a half circle, etc.)
+  domain: 1
+  # X offset from the original location
+  x: 0
+  # Y offset from the original location
+  y: 0
+  # Z offset from the original location
+  z: 0
+linear:
+  formula: 1
+  steps: 20
+  copies: 1
+  domain: 0
+  x: 0
+  y: 0
+  z: 0
+linear-quick:
+  formula: 1
+  steps: 10
+  copies: 1
+  domain: 0
+  x: 0
+  y: 0
+  z: 0
+still:
+  formula: 0
+  steps: 20
+  copies: 1
+  domain: 0
+  x: 0
+  y: 0
+  z: 0
+one-point:
+  formula: 1
+  steps: 1
+  copies: 1
+  domain: 1
+  x: 0
+  y: 0
+  z: 0
+two-point:
+  formula: 1
+  steps: 2
+  copies: 1
+  domain: 1
+  x: 0
+  y: 0
+  z: 0
+three-point:
+  formula: 1
+  steps: 3
+  copies: 1
+  domain: 1
+  x: 0
+  y: 0
+  z: 0
+one-circle:
+  formula: 1
+  steps: 20
+  copies: 1
+  domain: 1
+  x: 0
+  y: 0
+  z: 0
+two-circle:
+  formula: 1
+  steps: 20
+  copies: 2
+  domain: 1
+  x: 0
+  y: 0
+  z: 0
+three-circle:
+  formula: 1
+  steps: 20
+  copies: 3
+  domain: 1
+  x: 0
+  y: 0
+  z: 0
+one-spiral:
+  formula: t
+  steps: 20
+  copies: 1
+  domain: 1
+  x: 0
+  y: 0
+  z: 0
+two-spiral:
+  formula: t*0.5
+  steps: 40
+  copies: 1
+  domain: 2
+  x: 0
+  y: 0
+  z: 0
+three-spiral:
+  formula: t*0.333
+  steps: 60
+  copies: 1
+  domain: 3
+  x: 0
+  y: 0
+  z: 0
+square:
+  formula: 1/c
+  steps: 5
+  copies: 8
+  domain: 0.125
+  x: 0
+  y: 0
+  z: 0
+pentagon:
+  formula: 1/c
+  steps: 5
+  copies: 10
+  domain: 0.1
+  x: 0
+  y: 0
+  z: 0
+hexagon:
+  formula: 1/c
+  steps: 4
+  copies: 12
+  domain: 0.08333
+  x: 0
+  y: 0
+  z: 0
 }}}
