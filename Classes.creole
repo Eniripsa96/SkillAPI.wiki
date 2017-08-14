@@ -1,4 +1,4 @@
-== Overvie ==
+== Overview ==
 Players are able to profess into classes that each have their own sets of skills, damage, health, and mana. Each class can also profess into additional classes one they reach the required levels. 
 
 {{http://dev.bukkit.org/media/images/66/223/classOptions.png|Class Professions}}
