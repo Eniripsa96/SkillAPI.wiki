@@ -1,3 +1,4 @@
+== Available Placeholders ==
 | %sapi_attrib_points% | Number of attribute points available
 | %sapi_attrib_spent:<attribute>% | Number of attribute points invested into the given attribute
 | %sapi_attrib_total:<attribute>% | Total for the given attribute including equipment, invested points, base class attributes, and other bonuses 
