@@ -32,7 +32,9 @@ The <stat> part is the stat to modify, which can be one of these stats:
 | physical-damage | The amount of damage done by physical (basic or projectile) attacks |
 | physical-defense | The amount of damage taken by physical (basic or projectile) attacks |
 | skill-damage | The amount of damage done by skills |
+| skill-damage-<classification> | The amount of damage done by skills with the specified classification |
 | skill-defense | The amount of damage taken by skills |
+| skill-defense-<classification> | The amount of damage taken by skills with the specified classification |
 | move-speed | The movement speed of the player |
 
 == Dynamic Settings ==
