@@ -36,7 +36,7 @@ The <stat> part is the stat to modify, which can be one of these stats:
 | skill-defense | The amount of damage taken by skills |
 | skill-defense-<classification> | The amount of damage taken by skills with the specified classification |
 | move-speed | The movement speed of the player |
-|__________________________|
+|____________________________________|
 
 == Dynamic Settings ==
 Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
