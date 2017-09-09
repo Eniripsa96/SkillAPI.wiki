@@ -4,7 +4,7 @@ These are the currently available features. This list will continue to grow over
 | Casting | [[Slot Casting | _Slot Casting]] \\ [[Custom Casting | _Custom Casting]] \\ [[Combat Casting | _Combat Casting]]
 | Experience | Breaking Blocks \\ Placing Blocks \\ Crafting
 | Conditions | [[Else | _Condition Else]] \\ [[Entity Type | _Condition Entity Type]] \\ [[Permission | _Condition Permission]] \\ [[Slot | _Condition Slot]]
-| Mechanics | [[Forget Targets | _Mechanic Forget Targets]] \\ [[Held Item | _Mechanic Held Item]] \\ [[Particle Effect | _Mechanic Particle Effect]] \\ [[Cancel Effect | _Mechanic Cancel Effect]] \\ [[Value Health | _Mechanic Value Health]] \\ [[Value Lore Slot | _Mechanic Value Lore Slot]] \\ [[Value Mana | _Mechanic Value Mana]] 
-| Configuration | [[Fully custom GUI layouts | _Custom GUIS]] \\ [[Custom Item Slots | _Custom Item Slots]] \\ [[Advanced Formulas | _SkillAPI Formulas]] \\ SQL Synchronization
-| Optimizations | Asynchronous Tasks \\ Cached item data \\ Dynamic Event Registration \\ Nearest Target Efficiency \\ Parsed Formula Efficiency
+| Mechanics | [[Buff | _Mechanic Buff]] | [[Forget Targets | _Mechanic Forget Targets]] \\ [[Held Item | _Mechanic Held Item]] \\ [[Particle Effect | _Mechanic Particle Effect]] \\ [[Cancel Effect | _Mechanic Cancel Effect]] \\ [[Value Health | _Mechanic Value Health]] \\ [[Value Lore Slot | _Mechanic Value Lore Slot]] \\ [[Value Mana | _Mechanic Value Mana]] 
+| Configuration | [[Fully custom GUI layouts | _Custom GUIS]] \\ [[Custom Item Slots | _Custom Item Slots]] \\ [[Advanced Formulas | _SkillAPI Formulas]] \\ Elemental Damage
+| Optimizations | Attribute Optimizations \\ Asynchronous Tasks \\ Cached item data \\ Dynamic Event Registration \\ Nearest Target Efficiency \\ Parsed Formula Efficiency
 | Other | [[PlaceholderAPI Support | _PlaceholderAPI]]
