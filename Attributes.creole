@@ -41,7 +41,7 @@ The <stat> part is the stat to modify, which can be one of these stats:
 | armor-toughness | [PREM, 1.9+] Secondary vanilla damage mitigation |
 | luck | [PREM, 1.9+] loot table chances |
 | exp | [PREM] increases all class experience gained |
-| defense-<type> | [PREM] Reduces damage taken from various damage sources. See the [[DamageCause docs|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] to see supported types. Use lower-case versions of it, such as "defense-block_explosion".
+| defense-<type> | [PREM] Reduces damage taken from various damage sources. See the [[DamageCause docs|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] to see supported types. Use lower-case versions of it, such as \\ "defense-block_explosion".
 |____________________________________|
 
 == Dynamic Settings ==
