@@ -44,6 +44,7 @@ The <stat> part is the stat to modify, which can be one of these stats:
 | defense-<type> | [PREM] Reduces damage taken from various damage sources. See the [[DamageCause docs|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] to see supported types. Use lower-case versions of it, such as \\ "defense-block_explosion".
 | hunger | [PREM] Increases how long hunger lasts. This attribute is always based off of a base value of 1. A resulting value of 2 would double how long the hunger bar lasts, for example.
 | hunger-heal | [PREM] Increases how much you heal while satiated
+| cooldown | [PREM] Modifies skill cooldowns |
 |____________________________________|
 
 == Dynamic Settings ==
