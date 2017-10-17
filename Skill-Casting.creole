@@ -29,4 +29,14 @@ Usage:
 == Click Combinations ==
 Adds 4-click combos to each active skill in their descriptions that when clicked will cast the skill 
 This must be enabled in the config via the option "use-click-combos" 
-Usage: click the combination of left, right, and optionally shift clicks, to cast a skill
+Usage: click the combination of keys for a skill to cast it
+
+Supported clicks:
+|= Click type |= Shorthand |= Enabled by default
+| Left | L | true
+| Right | R | true
+| Shift | S | false
+| Left Shift | LS | false
+| Right Shift | RS | false
+| Spacebar (Jump) | P | false
+| Q (Drop) | Q | false
