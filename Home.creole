@@ -1,4 +1,4 @@
-{{https://dev.bukkit.org/media/images/92/365/titleWide.png|SkillAPI}}
+{{https://proxy.spigotmc.org/4d61b682327d93689c2d0de793932df5864203cf?url=https%3A%2F%2Fgithub.com%2FEniripsa96%2FSkillAPI%2Fblob%2Fmaster%2Feditor%2Fss%2Ftitle.PNG%3Fraw%3Dtrue|SkillAPI}}
 ----
 === Overview ===
 SkillAPI is a robust RPG plugin, allowing for the creation of custom skills and classes without the need of touching any code. An editor is available for making the process easy, or you can tap into the code API if you want more control.
