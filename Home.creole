@@ -3,7 +3,8 @@
 === Overview ===
 SkillAPI is a robust RPG plugin, allowing for the creation of custom skills and classes without the need of touching any code. An editor is available for making the process easy, or you can tap into the code API if you want more control.
 === Supported Servers ===
-Latest build supports 1.7.x, 1.8.x, and 1.9.x servers
+Latest build supports 1.7.x through 1.12.x servers. Tested on Spigot.
+Cauldron has limited support (some particles, action bars, and some other features will not work).
 === Dependencies ===
 * [[MCCore|http://dev.bukkit.org/bukkit-plugins/mccore/]]
 === Plugin Info ===
