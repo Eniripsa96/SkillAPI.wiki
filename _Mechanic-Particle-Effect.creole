@@ -32,5 +32,15 @@ The animation and shape formulas can use the following variables:
 | z | base Z value |
 | v | level of the effect (associated skill level) |
 
+=== Using Effects.yml ===
+Each entry in effects.yml has 7 options:
+| formula | Equation for determining the locations of particles
+| steps | how many positions to go through
+| copies | how many times to copy the particles (will be copied symmetrically around the center
+| domain | rotation that the formula goes through (0 is a straight line, 1 is a full circle) 
+| x | offset in the x direction
+| y | offset in the y direction
+| z | offset in the z direction
+
 === Usage Examples ===
 -- To be added --
