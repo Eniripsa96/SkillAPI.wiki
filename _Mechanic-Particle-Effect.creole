@@ -1,5 +1,5 @@
 === Effect ===
-Plays and advanced particle animation based on formulas.
+Plays an advanced particle animation based on formulas.
 
 === Options ===
 |= Name |= YAML Key |= Type |= Description |
