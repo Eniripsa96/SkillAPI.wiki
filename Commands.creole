@@ -2,12 +2,15 @@
 === /class acc <accountId> ===
 User: player only
 \\This changes the current active account for the player
-=== /class ap [player] amount ===
+=== /class ap [player] <amount> ===
 User: player or console
 \\Gives attribute points to yourself or a specified player
 === /class attr ===
 User: player only
 \\Opens the menu to invest points in and view attributes
+=== /class backup ===
+User: player or console
+\\Saves all data from SQL database to the local files (requires SQL to be enabled, will fail if using invalid credentials)
 === /class bar ===
 User: player only
 \\Toggles skill bars on or off (if enabled)
@@ -17,12 +20,18 @@ User: player only
 === /class cast <skill> ===
 User: player only
 \\This causes the player to cast the skill if all conditions are met
+=== /class changeclass <player> <group> <class> ===
+User: player only
+\\Changes the class of a player within the specified group to the target class. Levels remain the same.
 === /class clearbind ===
 User: player only
 \\This clears all bound skills the player has
 === /class combo <skill> <combo> ===
 User: player only
 \\Sets the click combo for the skill
+=== /class customize ===
+User: player only
+\\Opens a GUI for customizing all other GUIs for the plugin with options for pages, dimensions, positioning, which icons to include, etc. Use tools.yml to create extra items for GUIs.
 === /class exp [player] <amount> ===
 User: player or console
 \\This gives experience to a player
@@ -50,6 +59,9 @@ User: player or console
 === /class profess <class> ===
 User: player only
 \\This changes the player's class to the specified one unless they are not able to do so at the time
+=== /class refund ===
+User: player only
+\\Refunds all skill points for the player
 === /class reload ===
 User: player or console
 \\This reloads the plugin, unloading all data then reloading it to apply config changes (VERY SLOW)
@@ -59,9 +71,15 @@ User: player only
 === /class skill ===
 User: player only
 \\This causes the player to open up their skill tree
+=== /class switch <class> ===
+User: player only
+\\Changes the active account of the player to be the account with the given class
 === /class unbind ===
 User: player only
 \\This removes any binds on the player's held item
+=== /class world <world> ===
+User: player only
+\\Teleports the player to the given world
 === /class forceaccount <player> <accountId> ===
 User: console only
 \\Sets the active account for a specified player
@@ -76,3 +94,10 @@ User: console only
 === /class forceprofess <player> <class> ===
 User: console only
 \\Forces a player to try to profess as the specified class
+=== /class forcereset <player> [accountId] ===
+User: console only
+\\Forces a player to reset all of their progress on their current or specified account
+=== /class forceskill <player> <up|down|reset> <skill>
+\\"up" causes the skill to be upgraded
+\\"down" causes the skill to be downgraded
+\\"reset" causes the skill to be fully refunded
