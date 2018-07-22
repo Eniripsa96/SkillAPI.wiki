@@ -35,6 +35,7 @@ The <stat> part is the stat to modify, which can be one of these stats:
 | health | The max health of the player |
 | hunger | [PREM] Increases how long hunger lasts. This attribute is always based off of a base value of 1. A resulting value of 2 would double how long the hunger bar lasts, for example.
 | hunger-heal | [PREM] Increases how much you heal while satiated
+| knockback-resist | [PREM, 1.9+] Probability of resisting knockback as a decimal (1.0 is 100% change to resist)
 | luck | [PREM, 1.9+] loot table chances |
 | mana | The max mana of the player |
 | mana-regen | The amount of mana regeneration the player has |
