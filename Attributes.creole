@@ -26,25 +26,25 @@ Attributes can directly modify certain stats. The format for these is the follow
 
 The <stat> part is the stat to modify, which can be one of these stats:
 
+| armor | [PREM, 1.9+] Vanilla damage mitigation |
+| armor-toughness | [PREM, 1.9+] Secondary vanilla damage mitigation |
+| attack-speed | [PREM, 1.9+] Weapon recharge time |
+| cooldown | [PREM] Modifies skill cooldowns |
+| defense-<type> | [PREM] Reduces damage taken from various damage sources. See the [[DamageCause docs|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] to see supported types. Use lower-case versions of it, such as \\ "defense-block_explosion".
+| exp | [PREM] increases all class experience gained |
 | health | The max health of the player |
+| hunger | [PREM] Increases how long hunger lasts. This attribute is always based off of a base value of 1. A resulting value of 2 would double how long the hunger bar lasts, for example.
+| hunger-heal | [PREM] Increases how much you heal while satiated
+| luck | [PREM, 1.9+] loot table chances |
 | mana | The max mana of the player |
 | mana-regen | The amount of mana regeneration the player has |
+| move-speed | The movement speed of the player |
 | physical-damage | The amount of damage done by physical (basic or projectile) attacks |
 | physical-defense | The amount of damage taken by physical (basic or projectile) attacks |
 | skill-damage | The amount of damage done by skills |
 | skill-damage-<classification> | [PREM] The amount of damage done by skills with the specified classification |
 | skill-defense | The amount of damage taken by skills |
 | skill-defense-<classification> | [PREM] The amount of damage taken by skills with the specified classification |
-| move-speed | The movement speed of the player |
-| attack-speed | [PREM, 1.9+] Weapon recharge time |
-| armor | [PREM, 1.9+] Vanilla damage mitigation |
-| armor-toughness | [PREM, 1.9+] Secondary vanilla damage mitigation |
-| luck | [PREM, 1.9+] loot table chances |
-| exp | [PREM] increases all class experience gained |
-| defense-<type> | [PREM] Reduces damage taken from various damage sources. See the [[DamageCause docs|https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html]] to see supported types. Use lower-case versions of it, such as \\ "defense-block_explosion".
-| hunger | [PREM] Increases how long hunger lasts. This attribute is always based off of a base value of 1. A resulting value of 2 would double how long the hunger bar lasts, for example.
-| hunger-heal | [PREM] Increases how much you heal while satiated
-| cooldown | [PREM] Modifies skill cooldowns |
 |____________________________________|
 
 == Dynamic Settings ==
