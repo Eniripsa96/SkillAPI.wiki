@@ -1,15 +1,15 @@
 == Adding a single skill ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/saveButton.png}} | Click on the "Save" button in the skill effect editor. This will download the .yml file for you. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveSkillButton.png}} | Click on the "Save Skill" button in the skill effect editor. This will download the .yml file for you. |
 | {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/skillsFolder.png}} | Now just place that .yml file into the folder at \\{{{plugins > SkillAPI > dynamic > skill}}} \\ See the image to the left for an example. 
 | _______________________________ 
 
 == Adding a single class ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/classSave.png}} | Click on the "Save" button at the bottom when editing the class. This will download the .yml for you. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SaveClassButton.png}} | Click on the "Save Class" button at the bottom when editing the class. This will download the .yml for you. |
 | {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/classFolder.png}} | Now just place that .yml file into the folder at \\{{{plugins > SkillAPI > dynamic > class}}} \\ See the image to the left for an example.  |
 | _______________________________
 
 == Adding all at once ==
-| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/saveAll.png}} | Click on the "Save" button at the top right of the editor. This will give you two .yml files that contain the data for all skills and classes you've made. |
+| {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/BackupButton.png}} | Click on the "Backup All Data" button at the top right of the editor. This will give you two .yml files that contain the data for all skills and classes you've made. |
 | {{https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/dynamicFolder.png}} | Now just place both .yml files into the folder at \\{{{plugins > SkillAPI > dynamic}}} \\ See the image to the left for an example. Overwrite existing files and make sure the names are correct. |
 | _______________________________
 
