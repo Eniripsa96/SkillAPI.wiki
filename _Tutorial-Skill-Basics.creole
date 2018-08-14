@@ -9,4 +9,4 @@
 To make more skills, just click "+ New Skill" on the left side of the screen.
 
 == More Complex Effects ==
-For more complex effects, read the [[other tutorials|https://github.com/Eniripsa96/SkillAPI/wiki/Dynamic-Tool#complete-reference]] and check out the [[complete reference|https://github.com/Eniripsa96/SkillAPI/wiki/Dynamic-Tool#complete-reference]] that has descriptions and examples of each available component.
+For more complex effects, read the [[other tutorials|https://github.com/Eniripsa96/SkillAPI/wiki/Dynamic-Tool#tutorial-topics]] and check out the [[complete reference|https://github.com/Eniripsa96/SkillAPI/wiki/Dynamic-Tool#complete-reference]] that has descriptions and examples of each available component.
