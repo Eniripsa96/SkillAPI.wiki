@@ -1,5 +1,5 @@
-| [[https://people.rit.edu/sms6462/mc/help/img/class.png]] | When making a new class, you'll see the "Class Details" section where you can set up any available aspects of the class. |
-| [[https://people.rit.edu/sms6462/mc/help/img/parent.png]] | One major option is "Parent". This lets you set up class progression such as a Fighter turning into a Knight. To do so, when making the Knight, you would set its parent as Fighter. |
-| [[https://people.rit.edu/sms6462/mc/help/img/classAttributes.png]] | If you are using attributes can customized them, you can drop in your attributes.yml to the tool and the available options here will match your changes to the config. |
-| [[https://people.rit.edu/sms6462/mc/help/img/skillList.png]] | Make sure you add the skills you want the class to have. Each name goes on its own line. This list is not case-sensitive. |
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/ClassDetails.png]] | When making a new class, you'll see the "Class Details" section where you can set up any available aspects of the class. |
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/ClassParent.png]] | One major option is "Parent". This lets you set up class progression such as a Fighter turning into a Knight. To do so, when making the Knight, you would set its parent as Fighter. |
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/CustomAttributes.png]] | If you are using attributes can customized them, you can drop in your attributes.yml to the tool and the available options here will match your changes to the config. |
+| [[https://github.com/Eniripsa96/SkillAPI/blob/master/editor/ss/SkillList.png]] | Make sure you add the skills you want the class to have. Each name goes on its own line. This list is not case-sensitive. |
 | _______________________________ 
