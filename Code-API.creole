@@ -10,3 +10,5 @@ Examples are provided at the end of each tutorial.
 * [[Skills|_Tutorial Coding Skills]]
 * [[Classes|_Tutorial Coding Classes]]
 * [[Plugins|_Tutorial Coding Plugins]]
+* [[Dynamic Triggers|_Tutorial Coding Triggers]]
+* [[Dynamic Components|_Tutorial Coding Components]]
