@@ -750,27 +750,86 @@ strength:
 }}}
 == groups.yml ==
 {{{
-# The class group the settings are for
-# There will be one for each group
-class:
 
-  # The permission the class requires or "none" if none are required
-  permission: none
+# Settings for classes with the group class
+# If new classes are loaded with different groups,
+# the new groups will show up in this file after the first load.
+class: 
 
-  # The default class players start as in this group
-  default: none
+  # The starting class for all players for this group.
+  # "none" will result in no starting class
+  default: 'none'
 
-  # The starting number of skill points for classes in the group
+  # The permission required to profess as any class in this group.
+  # "none" will result in no permissions being required
+  permission: 'none'
+
+  # Whether or not to reset a players level and skill points to starting values
+  # when professing into a subclass
+  profess-reset: 'false'
+
+  # Whether or not this class is reset when players use the reset command
+  can-reset: 'true'
+
+  # Whether or not to show a scoreboard for classes within this group.
+  # Scoreboards must be enabled for this to work.
+  show-scoreboard: 'true'
+
+  # Percentage of experience lost upon dying.
+  # This will not cause players to lose levels.
+  exp-lost-on-death: 0.0
+
+  # Number of skill points players start with
   starting-points: 1
 
-  # How many skill points a player gains for the group each level
+  # How many skill points a player gains every level.
+  # You can use decimal values for one point every few levels.
+  # 0.2, for instance, would give one point every 5 levels.
+  # If use-custom-points is enabled, this is ignored
   points-per-level: 1
 
-  # Whether or not players reset to level 1 upon professing to higher tiers
-  profess-reset: false
+  # Number of attribute points players start with
+  starting-attribs: 0
 
-  # The amount of experience lost for the group upon dying
-  exp-lost-on-death: 0.0
+  # How many attribute points a player gains every level.
+  # You can use decimal values for one point every few levels.
+  # 0.2, for instance, would give one point every 5 levels.
+  # If use-custom-attribute-points is enabled, this is ignored.
+  attribs-per-level: 1
+
+  # Whether or not players professed as the same base class in this group
+  # are considered allies and cannot attack each other
+  friendly: 'false'
+
+  # Whether or not to use custom skill point distribution.
+  # When enabled, skill points are given based on custom-points
+  # instead of points-per-level
+  use-custom-points: 'false'
+
+  # Defines how many skill points players get at specific levels.
+  # This only applies when use-custom-points is set to "true".
+  # Numbers on the left are the level the skill points are given.
+  # Numbers on the right are how many skill points are given.
+  custom-points: 
+    5: 1
+    10: 1
+    15: 1
+    20: 1
+
+  # Whether or not to use custom attribute point distribution.
+  # When enabled, attribute points are given based on custom-attribute-points
+  # instead of attribs-per-level
+  use-custom-attribute-points: 'false'
+
+  # Defines how many attribute points players get at specific levels.
+  # This only applies when use-custom-attribute-points is set to "true".
+  # Numbers on the left are the level the attribute points are given.
+  # Numbers on the right are how many attribute points are given.
+  custom-attribute-points: 
+    5: 1
+    10: 1
+    15: 1
+    20: 1
 }}}
 == commands.yml ==
 {{{
@@ -786,10 +845,9 @@ acc:
   args: '<accountId>'
   sender: 'PLAYER_ONLY'
   enabled: 'true'
+  cooldown: 0
   messages: 
     account-changed: '&2Your account has been changed'
-    not-account: '&cThat is not a valid account ID'
-  cooldown: 0
 bind: 
   name: 'bind'
   description: 'Binds a skill'
@@ -800,6 +858,7 @@ bind:
   cooldown: 0
   messages: 
     skill-bound: '&6{skill} &2has been bound to &6{item}'
+    not-skill: '&4You do not have that skill'
 cast: 
   name: 'cast'
   description: 'Casts a skill'
@@ -808,6 +867,9 @@ cast:
   sender: 'PLAYER_ONLY'
   enabled: 'true'
   cooldown: 0
+  messages: 
+    not-unlocked: '&cYou cannot cast that skill'
+    not-skill: '&cThat is not a valid skill name'
 clearbind: 
   name: 'clearbind'
   description: 'Clears skill binds'
@@ -816,16 +878,26 @@ clearbind:
   sender: 'PLAYER_ONLY'
   enabled: 'true'
   cooldown: 0
+customize: 
+  name: 'customize'
+  description: 'Opens GUI editor'
+  permission: 'skillapi.gui'
+  args: ''
+  sender: 'PLAYER_ONLY'
+  enabled: 'true'
+  cooldown: 0
 exp: 
   name: 'exp'
   description: 'Gives players exp'
   permission: 'skillapi.level'
-  args: '[player] <amount>'
+  args: '[player] <amount> [group]'
   sender: 'ANYONE'
   enabled: 'true'
+  cooldown: 0
   messages: 
     received-exp: '&2You have received &6{exp} experience &2from &6{player}'
-  cooldown: 0
+    not-player: '&cThat is not a valid player name'
+    gave-exp: '&2You have given &6{player} {exp} experience'
 info: 
   name: 'info'
   description: 'Shows class info'
@@ -833,6 +905,7 @@ info:
   args: '[player]'
   sender: 'ANYONE'
   enabled: 'true'
+  cooldown: 0
   messages: 
     title: '&8--&2 {player} &8-----------'
     separator: '&8----------------------------'
@@ -841,17 +914,17 @@ info:
     exp: '&bExp &2{exp}'
     end: '&8----------------------------'
     no-class: '&7Not Professed'
-  cooldown: 0
 level: 
   name: 'level'
   description: 'Gives players levels'
   permission: 'skillapi.level'
-  args: '[player] <amount>'
+  args: '[player] <amount> [group]'
   sender: 'ANYONE'
   enabled: 'true'
+  cooldown: 0
   messages: 
     received-level: '&2You have received &6{level} levels &2from &6{player}'
-  cooldown: 0
+    not-positive: '&cYou must give a positive amount of levels'
 list: 
   name: 'list'
   description: 'Displays accounts'
@@ -881,9 +954,9 @@ mana:
   args: '[player] <amount>'
   sender: 'ANYONE'
   enabled: 'true'
+  cooldown: 0
   messages: 
     received-mana: '&2You have received &6{mana} mana &2from &6{player}'
-  cooldown: 0
 options: 
   name: 'options'
   description: 'Views profess options'
@@ -891,6 +964,7 @@ options:
   args: ''
   sender: 'PLAYER_ONLY'
   enabled: 'true'
+  cooldown: 0
   messages: 
     title: '&8--&2 Profess Options &8-----------'
     category: '&6{category}&7: '
@@ -898,7 +972,6 @@ options:
     separator: '&8----------------------------'
     no-options: '&7None'
     end: '&8----------------------------'
-  cooldown: 0
 points: 
   name: 'points'
   description: 'Gives player points'
@@ -906,9 +979,9 @@ points:
   args: '[player] <amount>'
   sender: 'ANYONE'
   enabled: 'true'
+  cooldown: 0
   messages: 
     received-points: '&2You have received &6{points} skill points &2from &6{player}'
-  cooldown: 0
 profess: 
   name: 'profess'
   description: 'Professes classes'
@@ -916,11 +989,12 @@ profess:
   args: '<class>'
   sender: 'PLAYER_ONLY'
   enabled: 'true'
+  cooldown: 0
   messages: 
     professed: '&2You are now a &6{class}'
     invalid-class: '&cThat is not a valid class'
     cannot-profess: '&cYou cannot profess to this class currently'
-  cooldown: 0
+    not-available: "&cThere's no profession available at this time"
 reload: 
   name: 'reload'
   description: 'Reloads the plugin'
@@ -938,11 +1012,11 @@ reset:
   args: ''
   sender: 'PLAYER_ONLY'
   enabled: 'true'
+  cooldown: 0
   messages: 
     reset: '&2You have reset your active account data'
     confirm: "&4This will delete your active account's data entirely"
     instructions: '&7Type &6/class reset confirm&7 to continue'
-  cooldown: 0
 skill: 
   name: 'skill'
   description: 'Shows player skills'
@@ -950,11 +1024,10 @@ skill:
   args: ''
   sender: 'PLAYER_ONLY'
   enabled: 'true'
-  messages: 
-    map-given: '&2You were given the skill tree map. Hold it in your hand to view skills.'
-    map-owned: '&cYou already have the skill tree map'
-    no-skills: '&cYou have no skills to view'
   cooldown: 0
+  messages: 
+    no-skills: '&cYou have no skills to view'
+    map-given: '&2You were given the skill tree map. Hold it in your hand to view skills.'
 unbind: 
   name: 'unbind'
   description: 'Unbinds held item'
@@ -963,11 +1036,29 @@ unbind:
   sender: 'PLAYER_ONLY'
   enabled: 'true'
   cooldown: 0
+  messages: 
+    skill-unbound: '&6{skill} &2has been unbound from &6{item}'
 forceaccount: 
   name: 'forceaccount'
   description: "Changes player's account"
   permission: 'skillapi.force'
   args: '<player> <accountId>'
+  sender: 'CONSOLE_ONLY'
+  enabled: 'true'
+  cooldown: 0
+forceattr: 
+  name: 'forceattr'
+  description: 'Refunds/gives attributes'
+  permission: 'skillapi.force'
+  args: '<player> [attr] [amount]'
+  sender: 'CONSOLE_ONLY'
+  enabled: 'true'
+  cooldown: 0
+forcecast: 
+  name: 'forcecast'
+  description: 'Player casts the skill'
+  permission: 'skillapi.force'
+  args: '<player> <skill> [level]'
   sender: 'CONSOLE_ONLY'
   enabled: 'true'
   cooldown: 0
@@ -978,31 +1069,23 @@ forceprofess:
   args: '<player> <class>'
   sender: 'CONSOLE_ONLY'
   enabled: 'true'
-  messages: 
-    success: '&6{player}&2 is now a &6{class}'
-    professed: '&2You are now a &6{class}'
   cooldown: 0
-bar: 
-  name: 'bar'
-  description: 'Toggles skill bar'
-  permission: 'skillapi.basic'
-  args: ''
-  sender: 'PLAYER_ONLY'
+forcereset: 
+  name: 'forcereset'
+  description: 'Resets player data'
+  permission: 'skillapi.force'
+  args: '<player> [account]'
+  sender: 'CONSOLE_ONLY'
   enabled: 'true'
-  messages: 
-    toggle-on: '&2Your skill bar has been &6enabled'
-    in-creative: '&4You cannot be in creative mode'
-    toggle-off: '&2Your skill bar has been &2disabled'
-    no-class: '&4You have not professed as any class yet'
-  cooldown: '0'
-combo: 
-  name: 'combo'
-  description: 'Sets skill combo'
-  permission: 'skillapi.basic'
-  args: '<skill> <combo>'
-  sender: 'PLAYER_ONLY'
+  cooldown: 0
+forceskill: 
+  name: 'forceskill'
+  description: 'Modifies skill levels'
+  permission: 'skillapi.force'
+  args: '<player> <up|down|reset> <skill>'
+  sender: 'CONSOLE_ONLY'
   enabled: 'true'
-  cooldown: '0'
+  cooldown: 0
 ap: 
   name: 'ap'
   description: 'Gives attrib points'
@@ -1010,9 +1093,9 @@ ap:
   args: '[player] <amount>'
   sender: 'ANYONE'
   enabled: 'true'
+  cooldown: 0
   messages: 
     received-points: '&2You have received &6{points} attribute points &2from &6{player}'
-  cooldown: 0
 attr: 
   name: 'attr'
   description: 'Opens attribute menu'
@@ -1021,6 +1104,57 @@ attr:
   sender: 'PLAYER_ONLY'
   enabled: 'true'
   cooldown: 0
+bar: 
+  name: 'bar'
+  description: 'Toggles skill bar'
+  permission: 'skillapi.basic'
+  args: ''
+  sender: 'PLAYER_ONLY'
+  enabled: 'true'
+  cooldown: 0
+  messages: 
+    toggle-off: '&2Your skill bar has been &2disabled'
+    toggle-on: '&2Your skill bar has been &6enabled'
+    in-creative: '&4You cannot be in creative mode'
+switch: 
+  name: 'switch'
+  description: 'Changes class'
+  permission: 'skillapi.basic'
+  args: '<class>'
+  sender: 'PLAYER_ONLY'
+  enabled: 'true'
+  cooldown: '0'
+  messages: 
+    account-changed: '&2You have changed classes'
+    not-class: '&cThat is not a valid class'
+world: 
+  name: 'world'
+  description: 'Moves to world'
+  permission: 'skillapi.world'
+  args: '<world>'
+  sender: 'PLAYER_ONLY'
+  enabled: 'true'
+  cooldown: 0
+changeclass: 
+  name: 'changeclass'
+  description: 'Swaps classes'
+  permission: 'skillapi.force'
+  args: '<player> <group> <class>'
+  sender: 'ANYONE'
+  enabled: 'true'
+  cooldown: 0
+backup: 
+  name: 'backup'
+  description: 'Backs up SQL data'
+  permission: 'skillapi.backup'
+  args: ''
+  sender: 'ANYONE'
+  enabled: 'true'
+  cooldown: '0'
+  messages: 
+    backup: '&2Starting backup asynchronously...'
+    failed: '&4SQL database backup failed - backed up {amount} entries'
+    done: '&2SQL database backup has finished successfully'
 scheme: 
   name: 'scheme'
   description: 'Views/sets map schemes'
@@ -1029,33 +1163,6 @@ scheme:
   sender: 'PLAYER_ONLY'
   enabled: 'true'
   cooldown: '0'
-forcecast: 
-  name: 'forcecast'
-  description: 'Player casts the skill'
-  permission: 'skillapi.force'
-  args: '<player> <skill> [level]'
-  sender: 'CONSOLE_ONLY'
-  enabled: 'true'
-  cooldown: 0
-forceattr: 
-  name: 'forceattr'
-  description: 'Refunds attributes'
-  permission: 'skillapi.force'
-  args: '<player> [attr] [amount]'
-  sender: 'CONSOLE_ONLY'
-  enabled: 'true'
-  cooldown: 0
-  messages: 
-    not-player: '&cThat is not a valid player name'
-    reset: "&6{player}'s &2attributes were refunded"
-customize: 
-  name: 'customize'
-  description: 'Opens GUI editor'
-  permission: 'skillapi.gui'
-  args: ''
-  sender: 'PLAYER_ONLY'
-  enabled: 'true'
-  cooldown: 0
 }}}
 == effects.yml ==
 {{{
