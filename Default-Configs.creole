@@ -1,20 +1,16 @@
 == General Configuration ==
 {{{
-# ---------------------------------------------- #
-#              General Configuration             #
-# ---------------------------------------------- #
-# If you are unsure of how to use this file,     #
-# but would like to change how the plugin shows  #
-# text, visit the BukkitDev page at:             #
-# http://dev.bukkit.org/bukkit-plugins/skillapi/ #
-# and look at the default configuration section  #
-# ---------------------------------------------- #
 Accounts:
   #
   # The main class group used for GUI displays
   main-class-group: class
   #
-  # Currently disabled, ignore this
+  # Allows one "account" per class, providing the "/class switch"
+  # command to change between them. This is an alternative to
+  # using "/class acc <id>" which professes as a class at the same
+  # time and makes it easier to correlate an account to a class.
+  # This will not work well if you have one common class
+  # that turns into the rest.
   one-per-class: false
   #
   # The max number of accounts a normal user can use
@@ -58,6 +54,15 @@ Targeting:
   # - world1
   # - world2
   player-ally: false
+  #
+  # Whether or not to check for player allies via Parties
+  parties-ally: false
+  #
+  # Whether or not for skills to affect NPCs
+  affect-npcs: false
+  #
+  # Whether or not for skills to affect armor stands
+  affect-armor-stands: false
 #
 Saving:
   #
@@ -77,6 +82,11 @@ Saving:
     database: plugins
     username: username
     password: password
+    # Time to wait on loading data from the SQL database in ticks.
+    # Can be used to give time for other servers to synchronize data. Note:
+    # this does not apply when loading player data on server startup since
+    # players wouldn't be coming from another server.
+    delay: 0
 #
 Classes:
   #
@@ -263,7 +273,7 @@ GUI:
 Casting:
   #
   # Whether or not the main casting option is enabled
-  enabled: true
+  enabled: false
   #
   # Whether or not to use the mult-bar implementation.
   # When enabled:
@@ -374,6 +384,12 @@ Click Combos:
   # Whether or not players can customize their combos
   allow-custom: false
   #
+  # Whether or not to automatically assign combos to skills
+  # without a combo manually defined. When disabled, only skills
+  # configured to have a combo or have had a combo set by
+  # a command will have combos.
+  auto-assign: true
+  #
   # Whether or not left clicks are allowed at all
   use-click-left: true
   #
@@ -382,6 +398,21 @@ Click Combos:
   #
   # Whether or not shift clicks are allowed at all
   use-click-shift: false
+  #
+  # Whether or not right shift clicks are allowed at all
+  # This will disable "use-click-shift" if enabled
+  use-click-right-shift: false
+  #
+  # Whether or not left shift clicks are allowed at all
+  # This will disable "use-click-shift" if enabled
+  use-click-left-shift: false
+  #
+  # Whether or not jump clicks are allowed at all
+  use-click-space: false
+  #
+  # Whether or not Q clicks are allowed at all.
+  # Enabling this disables dropping items via Q outside of menus.
+  use-click-q: false
   #
   # How many clicks are needed to perform a combo
   combo-size: 4
@@ -463,6 +494,10 @@ Experience:
   # Whether or not to show a message when losing exp de to dying
   lose-exp-message: true
   #
+  # Worlds where experience is not lost on death
+  lose-exp-blacklist:
+  - 'pvpWorld'
+  #
   # The formula used for calculating required experience
   # The formula is: x*lvl*lvl + y*lvl + z
   formula:
@@ -474,34 +509,41 @@ Experience:
   use-custom: false
   #
   # The custom formula to use with 'lvl' being the current player level
+  # Note: this formula does not use x, y, or z. Use numbers directly
+  # in the formula instead.
   custom-formula: '25(1.1^(lvl-1))'
   #
   # The experience yields from each mob type
   # When exp orbs are enabled, these values are ignored
   yields:
-    blaze: 10
-    cavespider: 5
-    creeper: 3
-    elderguardian: 10
-    enderdragon: 400
-    enderman: 5
-    endermite: 3
-    ghast: 5
-    giant: 20
-    guardian: 10
-    irongolem: 10
-    magmacube: 1
-    pigzombie: 5
-    player: 5
-    shulker: 5
-    silverfish: 2
-    skeleton: 3
-    slime: 1
-    spider: 3
-    witch: 3
-    wither: 500
-    witherskeleton: 5
-    zombie: 2
+    blaze: '10'
+    cavespider: '5'
+    creeper: '3'
+    elderguardian: '10'
+    enderdragon: '400'
+    enderman: '5'
+    endermite: '3'
+    evoker: '10'
+    ghast: '5'
+    giant: '20'
+    guardian: '10'
+    husk: '2'
+    irongolem: '10'
+    magmacube: '1'
+    pigzombie: '5'
+    player: '5'
+    shulker: '5'
+    silverfish: '2'
+    skeleton: '3'
+    slime: '1'
+    spider: '3'
+    stray: '5'
+    vex: '3'
+    vindicator: '5'
+    witch: '3'
+    wither: '500'
+    witherskeleton: '5'
+    zombie: '2'
 #
 # How much logging to do when loading SkillAPI
 # When testing setting up skills/classes, increase this to 1-5
