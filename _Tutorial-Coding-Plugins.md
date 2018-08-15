@@ -42,7 +42,14 @@ api.addClasses(
     new MyClass4()
 );
 ```
-## Step 4 - Test! 
+## Step 4 - Provide Dynamic Components
+If you are developing dynamic components, you can also implement the following to methods for SkillAPI to load them:
+```java
+List<Trigger> getTriggers();
+List<CustomEffectComponent> getComponents();
+```
+When implementing them, just provide a list of whichever triggers/components you have created and SkillAPI will take care of the rest.
+## Step 5 - Test! 
 Once you have your own skills and classes and have added them to the API, you are ready to test them! Compile your plugin and try it out.
 
 ### Example
@@ -71,6 +78,21 @@ public class ExamplePlugin extends JavaPlugin implements SkillPlugin {
     public void registerClasses(SkillAPI skillAPI) {
         skillAPI.addClasses(
                 new Alchemist()
+        );
+    }
+    
+    @Override
+    public List<Trigger> getTriggers() {
+        return ImmutableList.of(
+                new CustomSkillDealtTrigger()
+        );
+    }
+    
+    @Override
+    public List<CustomEffectComponent> getComponents() {
+        return ImmutableList.of(
+            new CustomExplosionMechanic(),
+            new CustomChanceCondition()    
         );
     }
 }
