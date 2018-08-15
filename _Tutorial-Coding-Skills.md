@@ -1,11 +1,11 @@
-== Step 1 - Extend Skill ==
+## Step 1 - Extend Skill
 To begin, you need to make a java class that extends Skill. This is the base class provided by SkillAPI that acts as a template for a skill. Your class should look something like this:
-{{{
+```java
 public class MySkill extends Skill
-}}}
-== Step 2 - The Constructor ==
+```
+## Step 2 - The Constructor
 Skill provides four different constructors for you to use. What one you use depends on what you want the skill to be. The four options are:
-{{{
+```java
 //This constructor is to make a basic skill with the default layout for the icon. 
 //
 // The "name" is what you want to call the skill. This is used to cast the skill via
@@ -35,17 +35,17 @@ Skill(String name, String type, ItemStack indicator, int maxLevel);
 
 // This is like the previous one, but has the same requirement options as the second constructor.
 Skill(String name, String type, ItemStack indicator, int maxLevel, String skillReq, int skillReqLevel);
-}}}
-== Step 3 - Description ==
+```
+## Step 3 - Description
 You can give a description for the skill which will show up in the icon text. To add to the description, use this method:
-{{{
+```java
 // You can add as many lines as you want.
 // It is suggested to keep lines between 20-30 characters on average
 getDescription().add("line of text");
-}}}
-== Step 4 - Attributes ==
+```
+## Step 4 - Attributes
 You can set attributes for the skill to either control built-in settings like cooldown, skill point cost, mana cost, or level requirement. These can also be used to set your own values to use in your mechanics. All the attributes you set will be automatically configurable. Here\'s how to set them:
-{{{
+```java
 // The general method structure:
 // settings.set(String key, double base, double scale);
 // settings.set(String key, Object value);
@@ -73,11 +73,11 @@ settings.set(SkillAttribute.MANA, 10, 2);
 // You can define as many custom attributes as you want using strings as keys
 settings.set("Damage", 5, 2);
 settings.set("Duration", 3, 1);
-}}}
-== Step 5 - Implementing a Skill Type ==
+```
+## Step 5 - Implementing a Skill Type
 Your skill should implement one of the three available interfaces to line it up with the API. You can implement more than one if you want to, although generally this is not necessary. The available interfaces are:
-=== SkillShot ===
-{{{
+### SkillShot
+```java
 // Interface for skills that can be cast without a direct target.
 // Common applications would include firing projectiles, self-targeting
 // skills, and AOE abilities around yourself or where you are looking.
@@ -89,9 +89,9 @@ public interface SkillShot {
     // This provides who is casting the skill and the level they have reached for the skill
     public boolean cast(LivingEntity user, int level);
 }
-}}}
-=== TargetSkill ===
-{{{
+```
+### TargetSkill
+```java
 // Interface for skills that can only be cast on a direct target.
 // Common applications would include striking a single enemy, 
 // charging to the target, swapping places, or effects like that.
@@ -102,9 +102,9 @@ public interface TargetSkill {
     // who they are targeting, and whether or not the target is an ally of the caster.
     public boolean cast(LivingEntity user, LivingEntity target, int level, boolean ally);
 }
-}}}
-=== PassiveSkill ===
-{{{
+```
+### PassiveSkill
+```java
 // This interface doesn\'t give a skill the ability to be cast, but provides
 // ways to set up and clean up skills that act the moment the player gets
 // the skill and stop when they lose the skill, die, or log off.
@@ -127,11 +127,11 @@ public interface PassiveSkill {
     // user dies, logs out, or downgrades the skill back to level 0.
     public void stopEffects(LivingEntity user, int level);
 }
-}}}
-== Step 6 - Events ==
+```
+## Step 6 - Events
 If you need to use events in your skill, you just need to implement Bukkit\'s Listener class and SkillAPI will automatically handle registering your EventHandler methods.
-=== Example Skill ===
-{{{
+### Example Skill
+```java
 import com.rit.sucy.player.Protection;
 import com.sucy.skill.api.skills.Skill;
 import com.sucy.skill.api.skills.SkillAttribute;
@@ -214,4 +214,4 @@ public class HealthPotion extends Skill implements SkillShot, Listener {
         }
     }
 }
-}}}
+```
