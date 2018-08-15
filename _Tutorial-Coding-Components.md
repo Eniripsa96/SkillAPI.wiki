@@ -62,7 +62,7 @@ List<EditorOption> getOptions();
 public boolean execute(LivingEntity caster, int level, List<LivingEntity> targets);
 ```
 ## Step 3 - Include the component in your SkillPlugin method
-See [Coding Plugins](https://github.com/Eniripsa96/SkillAPI/wiki/_Tutorial-Coding-Plugins)
+See [Coding Plugins](https://github.com/Eniripsa96/SkillAPI/wiki/_Tutorial-Coding-Plugins#step-4---provide-dynamic-components)
 ## Step 4 - Test
 Start up your server after finishing the above and your component should be loaded into SkillAPI. Check the file at `plugins/SkillAPI/tool-config.json` and your component along with its settings should be in the file. Drop that JSON file into the dynamic editor and your component should now be an option in the tool. Make a skill with your trigger and try it out!
 
