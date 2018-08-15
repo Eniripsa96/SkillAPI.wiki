@@ -1,5 +1,5 @@
-== General Configuration ==
-{{{
+## General Configuration
+```yaml
 Accounts:
   #
   # The main class group used for GUI displays
@@ -577,9 +577,9 @@ Worlds:
   # The worlds to include in the enable/disable list
   worlds:
   - world
-}}}
-== language.yml ==
-{{{
+```
+## language.yml
+```yaml
 # ---------------------------------------------- #
 #             Language Configuration             #
 # ---------------------------------------------- #
@@ -644,9 +644,9 @@ Combo:
   left: '&6Left'
   right: '&6Right'
   shift: '&6Shift'
-}}}
-== attributes.yml ==
-{{{
+```
+## attributes.yml
+```yaml
 # Attributes.yml
 #
 # For full details, visit
@@ -747,9 +747,9 @@ strength:
     target: {}
   stats:
     physical-damage: 'a*0.025+1*v'
-}}}
-== groups.yml ==
-{{{
+```
+## groups.yml
+```yaml
 
 # Settings for classes with the group class
 # If new classes are loaded with different groups,
@@ -830,9 +830,9 @@ class:
     10: 1
     15: 1
     20: 1
-}}}
-== commands.yml ==
-{{{
+```
+## commands.yml
+```yaml
 class: 
   name: 'class'
   sender: 'ANYONE'
@@ -1163,9 +1163,9 @@ scheme:
   sender: 'PLAYER_ONLY'
   enabled: 'true'
   cooldown: '0'
-}}}
-== effects.yml ==
-{{{
+```
+## effects.yml
+```yaml
 # These keys are used in the "Shape" and "Animation" options for the Particle Effect mechanic
 # When used for the "Shape" option, these will be how the particles are arranged
 # When used for the "Animation" option, the formula will make up the path the particles follow
@@ -1308,4 +1308,4 @@ hexagon:
   x: 0
   y: 0
   z: 0
-}}}
+```
