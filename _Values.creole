@@ -4,8 +4,15 @@ Values are numbers set via skills that can be used in a variety of ways within d
 === Related Mechanics ===
 * [[Value Add|_Mechanic Value Add]]
 * [[Value Attribute|_Mechanic Value Attribute]]
+* [[Value Copy|_Mechanic Value Copy]]
+* [[Value Distance|_Mechanic Value Distance]]
+* [[Value Health|_Mechanic Value Health]]
+* [[Value Location|_Mechanic Value Location]]
 * [[Value Lore|_Mechanic Value Lore]]
+* [[Value Lore Slot|_Mechanic Value Lore Slot]]
+* [[Value Mana|_Mechanic Value Mana]]
 * [[Value Multiply|_Mechanic Value Multiply]]
+* [[Value Placeholder|_Mechanic Value Placeholder]]
 * [[Value Random|_Mechanic Value Random]]
 * [[Value Set|_Mechanic Value Set]]
 
