@@ -21,8 +21,9 @@ You can find the editor here:
 == Complete Reference ==
 
 === Triggers ===
-| [[Cast|_Trigger Cast]] | [[Cleanup|_Trigger Cleanup]] | [[Crouch|_Trigger Crouch]] | [[Death|_Trigger Death]] | 
-| [[Initialize|_Trigger Initialize]] | [[Kill|_Trigger Kill]] | [[Land|_Trigger Land]] | [[Launch|_Trigger Launch]] | 
+| [[Block Break|_Trigger Block Break]] | [[Block Place|_Trigger Block Place]] | [[Cast|_Trigger Cast]] | [[Cleanup|_Trigger Cleanup]] |
+| [[Crouch|_Trigger Crouch]] | [[Death|_Trigger Death]] | [[Initialize|_Trigger Initialize]] | [[Environment Damage|_Trigger Environment Damage]] | 
+| [[Kill|_Trigger Kill]] | [[Land|_Trigger Land]] | [[Launch|_Trigger Launch]] | [[Move|_Trigger Move]] |
 | [[Physical Damage|_Trigger Physical Damage]] | [[Skill Damage|_Trigger Skill Damage]] | [[Took Physical Damage|_Trigger Took Physical Damage]] | [[Took Skill Damage|_Trigger Took Skill Damage]] |
 
 === Targets ===
@@ -32,26 +33,32 @@ You can find the editor here:
 
 === Conditions ===
 | [[Armor|_Condition Armor]] | [[Attribute|_Condition Attribute]] | [[Biome|_Condition Biome]] | [[Block|_Condition Block]] | 
-| [[Chance|_Condition Chance]] | [[Class|_Condition Class]] | [[Class Level|_Condition Class Level]] | [[Combat|_Condition Combat]] | 
-| [[Crouch|_Condition Crouch]] | [[Direction|_Condition Direction]] | [[Elevation|_Condition Elevation]] | [[Fire|_Condition Fire]] | 
-| [[Flag|_Condition Flag]] | [[Health|_Condition Health]] | [[Inventory|_Condition Inventory]] | [[Item|_Condition Item]] | 
-| [[Light|_Condition Light]] | [[Mana|_Condition Mana]] | [[Name|_Condition Name]] | [[Offhand|_Condition Offhand]] | 
-| [[Potion|_Condition Potion]] | [[Skill Level|_Condition Skill Level]] | [[Slot|_Condition Slot]] | [[Status|_Condition Status]] | 
-| [[Time|_Condition Time]] | [[Tool|_Condition Tool]] | [[Value|_Condition Value]] | [[Water|_Condition Water]] | 
+| [[Cast Level|_Condition Cast Level]] | [[Ceiling|_Condition Ceiling]] | [[Chance|_Condition Chance]] | [[Class|_Condition Class]] | 
+| [[Class Level|_Condition Class Level]] | [[Combat|_Condition Combat]] | [[Crouch|_Condition Crouch]] | [[Direction|_Condition Direction]] | 
+| [[Elevation|_Condition Elevation]] | [[Else|_Condition Else]] | [[Entity Type|_Condition Entity Type]] | [[Fire|_Condition Fire]] | 
+| [[Flag|_Condition Flag]] | [[Ground|_Condition Ground]] | [[Health|_Condition Health]] | [[Inventory|_Condition Inventory]] | 
+| [[Item|_Condition Item]] | [[Light|_Condition Light]] | [[Lore|_Condition Lore]] | [[Mana|_Condition Mana]] | 
+| [[Name|_Condition Name]] | [[Offhand|_Condition Offhand]] | [[Permission|_Condition Permission]] | [[Potion|_Condition Potion]] | 
+| [[Skill Level|_Condition Skill Level]] | [[Slot|_Condition Slot]] | [[Status|_Condition Status]] | [[Time|_Condition Time]] | 
+| [[Tool|_Condition Tool]] | [[Value|_Condition Value]] | [[Water|_Condition Water]] | [[Weather|_Condition Weather]] | 
 
 === Mechanics ===
-| [[Attribute|_Mechanic Attribute]] | [[Block|_Mechanic Block]] | [[Cancel|_Mechanic Cancel]] | [[Channel|_Mechanic Channel]] | 
-| [[Cleanse|_Mechanic Cleanse]] | [[Command|_Mechanic Command]] | [[Cooldown|_Mechanic Cooldown]] | [[Damage|_Mechanic Damage]] | 
-| [[Damage Buff|_Mechanic Damage Buff]] | [[Damage Lore|_Mechanic Damage Lore]] | [[Defense Buff|_Mechanic Defense Buff]] | [[Delay|_Mechanic Delay]] | 
-| [[Disguise|_Mechanic Disguise]] | [[Explosion|_Mechanic Explosion]] | [[Fire|_Mechanic Fire]] | [[Flag|_Mechanic Flag]] | 
-| [[Flag Clear|_Mechanic Flag Clear]] | [[Flag Toggle|_Mechanic Flag Toggle]] | [[Heal|_Mechanic Heal]] | [[Immunity|_Mechanic Immunity]] | 
-| [[Interrupt|_Mechanic Interrupt]] | [[Item|_Mechanic Item]] | [[Item Projectile|_Mechanic Item Projectile]] | [[Item Remove|_Mechanic Item Remove]] | 
-| [[Launch|_Mechanic Launch]] | [[Lightning|_Mechanic Lightning]] | [[Mana|_Mechanic Mana]] | [[Message|_Mechanic Message]] | 
-| [[Particle|_Mechanic Particle]] | [[Particle Animation|_Mechanic Particle Animation]] | [[Particle Effect|_Mechanic Particle Effect]] | [[Particle Projectile|_Mechanic Particle Projectile]] | 
-| [[Passive|_Mechanic Passive]] | [[Permission|_Mechanic Permission]] | [[Potion|_Mechanic Potion]] | [[Potion Projectile|_Mechanic Potion Projectile]] | 
-| [[Projectile|_Mechanic Projectile]] | [[Purge|_Mechanic Purge]] | [[Push|_Mechanic Push]] | [[Remember Targets|_Mechanic Remember Targets]] | 
-| [[Repeat|_Mechanic Repeat]] | [[Sound|_Mechanic Sound]] | [[Speed|_Mechanic Speed]] | [[Status|_Mechanic Status]] 
-| [[Taunt|_Mechanic Taunt]] | [[Value Add|_Mechanic Value Add]] | [[Value Attribute|_Mechanic Value Attribute]] | [[Value Location|_Mechanic Value Location]] 
-| [[Value Lore|_Mechanic Value Lore]] | [[Value Multiply|_Mechanic Value Multiply]] | [[Value Random|_Mechanic Value Random]] | [[Value Set|_Mechanic Value Set]] 
-| [[Warp|_Mechanic Warp]] | [[Warp Location|_Mechanic Warp Location]] | [[Warp Random|_Mechanic Warp Random]] | [[Warp Swap|_Mechanic Warp Swap]] 
-| [[Warp Target|_Mechanic Warp Target]] | [[Warp Value|_Mechanic Warp Value]] | [[Wolf|_Mechanic Wolf]] | 
+| [[Attribute|_Mechanic Attribute]] | [[Block|_Mechanic Block]] | [[Buff|_Mechanic Buff]] | [[Cancel|_Mechanic Cancel]] | 
+| [[Cancel Effect|_Mechanic Cancel Effect]] | [[Channel|_Mechanic Channel]] | [[Cleanse|_Mechanic Cleanse]] | [[Command|_Mechanic Command]] | 
+| [[Cooldown|_Mechanic Cooldown]] | [[Damage|_Mechanic Damage]] | [[Damage Buff|_Mechanic Damage Buff]] | [[Damage Lore|_Mechanic Damage Lore]] | 
+| [[Defense Buff|_Mechanic Defense Buff]] | [[Delay|_Mechanic Delay]] | [[Disguise|_Mechanic Disguise]] | [[Durability|_Mechanic Durability]] | 
+| [[Explosion|_Mechanic Explosion]] | [[Fire|_Mechanic Fire]] | [[Flag|_Mechanic Flag]] | [[Flag Clear|_Mechanic Flag Clear]] | 
+| [[Flag Toggle|_Mechanic Flag Toggle]] | [[Food|_Mechanic Food]] | [[Forget Targets|_Mechanic Forget Targets]] | [[Heal|_Mechanic Heal]] | 
+| [[Health Set|_Mechanic Health Set]] | [[Held Item|_Mechanic Held Item]] | [[Immunity|_Mechanic Immunity]] | [[Interrupt|_Mechanic Interrupt]] | 
+| [[Item|_Mechanic Item]] | [[Item Projectile|_Mechanic Item Projectile]] | [[Item Remove|_Mechanic Item Remove]] | [[Launch|_Mechanic Launch]] | 
+| [[Lightning|_Mechanic Lightning]] | [[Mana|_Mechanic Mana]] | [[Message|_Mechanic Message]] | [[Particle|_Mechanic Particle]] | 
+| [[Particle Animation|_Mechanic Particle Animation]] | [[Particle Effect|_Mechanic Particle Effect]] | [[Particle Projectile|_Mechanic Particle Projectile]] | [[Passive|_Mechanic Passive]] | 
+| [[Permission|_Mechanic Permission]] | [[Potion|_Mechanic Potion]] | [[Potion Projectile|_Mechanic Potion Projectile]] | [[Projectile|_Mechanic Projectile]] | 
+| [[Purge|_Mechanic Purge]] | [[Push|_Mechanic Push]] | [[Remember Targets|_Mechanic Remember Targets]] | [[Repeat|_Mechanic Repeat]] | 
+| [[Sound|_Mechanic Sound]] | [[Speed|_Mechanic Speed]] | [[Status|_Mechanic Status]] | [[Taunt|_Mechanic Taunt]] | 
+| [[Trigger|_Mechanic Trigger]] | [[Value Add|_Mechanic Value Add]] | [[Value Attribute|_Mechanic Value Attribute]] | [[Value Copy|_Mechanic Value Copy]] | 
+| [[Value Distance|_Mechanic Value Distance]] | [[Value Health|_Mechanic Value Health]] | [[Value Location|_Mechanic Value Location]] | [[Value Lore|_Mechanic Value Lore]] | 
+| [[Value Lore Slot|_Mechanic Value Lore Slot]] | [[Value Mana|_Mechanic Value Mana]] | [[Value Multiply|_Mechanic Value Multiply]] | [[Value Placeholder|_Mechanic Value Placeholder]] | 
+| [[Value Random|_Mechanic Value Random]] | [[Value Set|_Mechanic Value Set]] | [[Warp|_Mechanic Warp]] | [[Warp Location|_Mechanic Warp Location]] | 
+| [[Warp Random|_Mechanic Warp Random]] | [[Warp Swap|_Mechanic Warp Swap]] | [[Warp Target|_Mechanic Warp Target]] | [[Warp Value|_Mechanic Warp Value]] | 
+| [[Wolf|_Mechanic Wolf]] | 
