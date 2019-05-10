@@ -40,4 +40,4 @@ For a list of the features the premium version adds, see [[Premium Features|Prem
 * [[Bukkit Page|http://dev.bukkit.org/bukkit-plugins/skillapi/]]
 * [[Dynamic Tool|http://eniripsa96.github.io/SkillAPI/]]
 * [[Example Skills|https://skillexamples.herokuapp.com/]]
-* [[Discord|https://discord.gg/Xuegdv]]
+* [[Discord|https://discord.gg/KX2ygZJ]]
