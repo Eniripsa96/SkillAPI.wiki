@@ -18,6 +18,8 @@ Items can provide bonus stats to players when enabled through the attributes sys
 
 Where {attr} is the type of attribute being given and {amount} is how many to give.
 
+example: {{{ Vitality: 10 }}}
+
 == Customizing Formats ==
 To change any of the above formats, open the config.yml and change the options in the "Items" section.
 
