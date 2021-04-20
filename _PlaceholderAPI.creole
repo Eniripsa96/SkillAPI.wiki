@@ -24,3 +24,4 @@
 | %sapi_skill_points:<group>% | Number of skill points available for a specific class group
 | %sapi_value:<key>% | A dynamic skill value using the given key. Will print names of targets saved via Remember mechanics
 | ___________________________________|
+QQ1250447239
