@@ -7,8 +7,8 @@ SkillAPI offers a simple way to tap into the code and start making your own skil
 
 == Tutorials ==
 Examples are provided at the end of each tutorial.
-* [[Skills|_Tutorial Coding Skill]]
-* [[Classes|_Tutorial Coding Classe]]
-* [[Plugins|_Tutorial Coding Plugin]]
-* [[Dynamic Triggers|_Tutorial Coding Trigger]]
-* [[Dynamic Components|_Tutorial Coding Component]]
+* [[Skills|_Tutorial Coding Skills]]
+* [[Classes|_Tutorial Coding Classes]]
+* [[Plugins|_Tutorial Coding Plugins]]
+* [[Dynamic Triggers|_Tutorial Coding Triggers]]
+* [[Dynamic Components|_Tutorial Coding Components]]
