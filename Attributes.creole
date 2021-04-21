@@ -51,7 +51,7 @@ The <stat> part is the stat to modify, which can be one of these stats:
 == Dynamic Settings ==
 Attributes can modify the settings for dynamic skills. They are organized by their category (Mechanic, Target, or Condition) and have the following format:
 
-{{{<componentName>-<valueKey>: '<formula>'}}}
+{{{<componentName>: '<formula>'}}}
 
 An example which raises damage by 2% per attribute point:
 
